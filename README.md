@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Muhammad Mamun Developer Banner">
+</p>
+
 # Hey there! 👋 I'm Muhammad Mamun
 
 ### Independent Developer | Building Digital Solutions
