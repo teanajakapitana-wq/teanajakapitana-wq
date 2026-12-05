@@ -46,6 +46,29 @@ Keep learning, keep building, and turn ideas into useful digital products.
 ---
 
 ⭐ Thanks for visiting my profile!
+
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=teanajakapitana-wq&show_icons=true&theme=tokyonight&hide_border=true" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=teanajakapitana-wq&layout=compact&theme=tokyonight&hide_border=true" height="165">
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=teanajakapitana-wq&theme=tokyonight&hide_border=true">
+</p>
+
+---
+
+<p align="center">
+  **Building • Learning • Improving**
+</p>
+
 <!--
 **teanajakapitana-wq/teanajakapitana-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
